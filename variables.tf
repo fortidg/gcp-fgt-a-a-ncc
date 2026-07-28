@@ -35,12 +35,6 @@ variable "enable_output" {
   description = "Debug"
 }
 
-variable "healthcheck_port" {
-  type        = number
-  default     = 8008
-  description = "Port used for LB health checks"
-}
-
 variable "flex_tokens" {
   type        = list(string)
   default     = ["", ""]

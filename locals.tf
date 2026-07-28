@@ -250,7 +250,6 @@ locals {
       template_file    = "fgt.conf"
       admin_port       = var.admin_port
       fgt_password     = var.fgt_password
-      healthcheck_port = var.healthcheck_port
       license_type     = var.license_type
       license_token    = local.flex_tokens[0] != "" ? local.flex_tokens[0] : null
       license_file     = local.fortigate_license_files["fgt1_instance"].name != null ? file(local.fortigate_license_files["fgt1_instance"].name) : null
@@ -267,7 +266,6 @@ locals {
       template_file    = "fgt.conf"
       admin_port       = var.admin_port
       fgt_password     = var.fgt_password
-      healthcheck_port = var.healthcheck_port
       license_type     = var.license_type
       license_token    = local.flex_tokens[1] != "" ? local.flex_tokens[1] : null
       license_file     = local.fortigate_license_files["fgt2_instance"].name != null ? file(local.fortigate_license_files["fgt2_instance"].name) : null

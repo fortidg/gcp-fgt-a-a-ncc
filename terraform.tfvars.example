@@ -7,10 +7,13 @@ zone2 = "az2 name"
 prefix = "resource_prefix"
 
 # FortiGate image and instance type
-# 7.4.7 BYOL is projects/fortigcp-project-001/global/images/fortinet-fgt-747-20250123-001-w-license
-# 7.4.7 PAYG is projects/fortigcp-project-001/global/images/fortinet-fgtondemand-747-20250123-001-w-license
-# 7.4.8 BYOL is projects/fortigcp-project-001/global/images/fortinet-fgt-748-20250529-001-w-license
-# 7.4.8 PAYG is "projects/fortigcp-project-001/global/images/fortinet-fgtondemand-748-20250529-001-w-license"
+# 7.4.9 PAYG is "projects/fortigcp-project-001/global/images/fortinet-fgtondemand-749-20251003-001-w-license"
+# 7.6.7 PAYG is "projects/fortigcp-project-001/global/images/fortinet-fgtondemand-767-20260604-001-w-license"
+# 7.8.0 PAYG is "projects/fortigcp-project-001/global/images/fortinet-fgtondemand-800-20260423-001-w-license"
+# 7.4.9 BYOL is "projects/fortigcp-project-001/global/images/fortinet-fgt-749-20251003-001-w-license"
+# 7.6.7 BYOL is "projects/fortigcp-project-001/global/images/fortinet-fgt-767-20260604-001-w-license"
+# 7.8.0 BYOL is "projects/fortigcp-project-001/global/images/fortinet-fgt-800-20260423-001-w-license"
+
 fortigate_vm_image     = "projects/fortigcp-project-001/global/images/fortinet-fgt-748-20250529-001-w-license"
 
 # Machine type - supports three families:
